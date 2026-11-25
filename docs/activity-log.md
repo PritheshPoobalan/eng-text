@@ -20,3 +20,4 @@
 - 2026-11-25T09:42:13Z | Document build and test steps
 - 2026-11-25T09:42:13Z | Add inline comments for complex logic
 - 2026-11-25T09:42:13Z | Update README with badges section
+- 2026-11-25T09:42:13Z | Document file and directory structure
