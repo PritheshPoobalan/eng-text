@@ -14,3 +14,4 @@
 - 2026-11-25T09:42:13Z | Update changelog with recent changes
 - 2026-11-25T09:42:13Z | Improve README formatting and structure
 - 2026-11-25T09:42:13Z | Add project architecture overview
+- 2026-11-25T09:42:13Z | Document dependency requirements
