@@ -8,3 +8,4 @@
 - 2026-11-25T09:42:13Z | Document return values in source comments
 - 2026-11-25T09:42:13Z | Add example configuration file
 - 2026-11-25T09:42:13Z | Add sample usage script
+- 2026-11-25T09:42:13Z | Create API endpoint documentation
