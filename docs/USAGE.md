@@ -1,59 +1,56 @@
-EngLang usage guide
-===================
+# Using EngLang
 
 This guide describes how to run EngLang scripts and the interactive session.
 All examples were checked against the eng.exe binary committed to this
 repository.
 
-Running a script file
----------------------
+## Modes
 
-Save an EngLang program in a plain-text file, conventionally with a .eng
-extension, then pass it to eng.exe:
+### Interactive mode
 
-    eng examples/hello.eng
+Run `eng.exe` with no arguments. The interpreter prints an `eng>` prompt.
+Type `exit` or `quit` to leave.
 
-If the file cannot be opened, eng.exe prints:
+### Script mode
 
-    Error opening file
+Run `eng.exe your_script.eng` to execute a script file. Scripts use the
+`.eng` extension.
 
-Interactive session
--------------------
+### Update mode
 
-Run eng with no arguments to start the REPL:
+Run `eng.exe update` to check for an updated binary. Follow the installer
+instructions in docs/INSTALL.md to apply updates.
 
-    eng
-    EngLang Interactive Mode (Type 'exit' or 'quit' to leave)
-    eng>
+## Language notes
 
-At the eng> prompt, enter commands one line at a time. Leave the session with
-exit or quit:
+EngLang is a small interpreted language. Observed language elements include:
 
-    eng> exit
-    Exiting EngLang Interactive Mode.
+- `Print` statement for output
+- `If ... then ... End If` conditional blocks
+- Variables
+- Numeric runtime errors reported as DOMAIN, OVERFLOW, PLOSS, or TLOSS
 
-Entering an unknown command prints:
+See docs/LANGUAGE.md for the full command reference.
 
-    Syntax Error: Unknown command. Line: <line>
+## Exit behavior
 
-The update argument
--------------------
+The interpreter exits when the script finishes, when `exit` or `quit` is
+typed in interactive mode, or on a syntax or runtime error.
 
-    eng update
+## Examples
 
-prints the update instructions embedded in the binary, which point at the
-installer script on the default branch.
+- `eng.exe` — interactive mode
+- `eng.exe examples/hello.eng` — run a script
+- `eng.exe update` — update check
 
-PATH setup
-----------
+## PATH setup
 
 install.ps1 adds ~/ENG to the user PATH so eng works from any directory. The
 change takes effect after you restart the terminal. If eng is not found after
 installation, confirm that ~/ENG contains eng.exe and that the directory is in
 your user PATH environment variable.
 
-Error messages
---------------
+## Error messages
 
 The binary can report:
 

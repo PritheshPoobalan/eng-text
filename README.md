@@ -51,13 +51,12 @@ On Windows, run install.ps1 in PowerShell. The script:
 
 One-liner:
 
-    Invoke-WebRequest -Uri "https://raw.githubusercontent.com/pripro101/ENG/main/install.ps1" -OutFile "$env:TEMP\install_eng.ps1"; & "$env:TEMP\install_eng.ps1"; Remove-Item "$env:TEMP\install_eng.ps1"
+    Invoke-WebRequest -Uri "https://raw.githubusercontent.com/PritheshPoobalan/ENG/main/install.ps1" -OutFile "$env:TEMP\install_eng.ps1"; & "$env:TEMP\install_eng.ps1"; Remove-Item "$env:TEMP\install_eng.ps1"
 
 After installation, restart your terminal and run eng from any directory.
 
 Note: in this repository the compiled binary is committed at the repository
-root as eng.exe, while install.ps1 downloads it from bin/eng.exe on the
-default branch. Keep both locations in sync when publishing a new build.
+root as eng.exe, and install.ps1 downloads it from that same raw URL.
 
 Usage
 -----
