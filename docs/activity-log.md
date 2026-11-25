@@ -43,3 +43,4 @@
 - 2026-11-25T09:42:14Z | Document release process
 - 2026-11-25T09:42:14Z | Add comments for constants and variables
 - 2026-11-25T09:42:14Z | Update README screenshots section
+- 2026-11-25T09:42:14Z | Document integration points
