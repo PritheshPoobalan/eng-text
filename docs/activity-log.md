@@ -66,3 +66,4 @@
 - 2026-11-25T09:42:14Z | Add comments for event handlers
 - 2026-11-25T09:42:14Z | Document backup and restore steps
 - 2026-11-25T09:42:14Z | Add inline comments for state management
+- 2026-11-25T09:42:14Z | Improve README linking
