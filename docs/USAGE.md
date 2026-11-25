@@ -39,9 +39,9 @@ typed in interactive mode, or on a syntax or runtime error.
 
 ## Examples
 
-- `eng.exe` — interactive mode
-- `eng.exe examples/hello.eng` — run a script
-- `eng.exe update` — update check
+- `eng.exe`: interactive mode
+- `eng.exe examples/hello.eng`: run a script
+- `eng.exe update`: update check
 
 ## PATH setup
 
