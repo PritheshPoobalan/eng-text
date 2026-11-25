@@ -152,3 +152,8 @@ Improved project documentation for ENG (entry 22, 2026-11-25T08:03:55Z).
 
 Improved project documentation for ENG (entry 25, 2026-11-25T08:03:55Z).
 - Clarified repository structure and purpose.
+
+## Documentation update 28
+
+Improved project documentation for ENG (entry 28, 2026-11-25T08:03:55Z).
+- Clarified repository structure and purpose.
