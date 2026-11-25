@@ -63,3 +63,4 @@
 - 2026-11-25T09:42:14Z | Improve documentation consistency
 - 2026-11-25T09:42:14Z | Document logging configuration
 - 2026-11-25T09:42:14Z | Add example monitoring setup
+- 2026-11-25T09:42:14Z | Add comments for event handlers
