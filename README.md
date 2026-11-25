@@ -1,40 +1,110 @@
-# EngLang
+ENG - EngLang scripting language
+================================
 
-EngLang is a small interpreted scripting language distributed as a pre-compiled Windows binary (`eng.exe`). It can run `.eng` script files or start an interactive REPL.
+EngLang is a small, interpreted scripting language for Windows, distributed as a
+single pre-compiled executable, eng.exe (built with MinGW-w64 GCC 13.2.0).
+Programs are plain-text files (by convention with a .eng extension) executed by
+eng.exe. With no arguments, eng.exe starts an interactive session.
 
-## Features
+This repository contains the eng.exe binary, the PowerShell installer
+(install.ps1), usage documentation, and example scripts. It is released into the
+public domain (see LICENSE).
 
-- Run a script: `eng your_script.eng`
-- Interactive mode: run `eng` with no arguments, type `exit` or `quit` to leave
-- Update: `eng update` downloads and runs the installer one-liner
-- Windows installer: `install.ps1` installs `eng.exe` to `%USERPROFILE%\ENG` and adds it to the user PATH
+Contents
+--------
 
-## Installation (Windows)
+- What is EngLang
+- Installation
+- Usage
+- Language reference
+- Examples
+- Updating
+- License
 
-Open PowerShell and run:
+What is EngLang
+---------------
 
-```powershell
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/PritheshPoobalan/ENG/main/install.ps1" -OutFile "$env:TEMP\install_eng.ps1"; & "$env:TEMP\install_eng.ps1"; Remove-Item "$env:TEMP\install_eng.ps1"
-```
+EngLang is a lightweight command language. Its binary recognizes these commands:
 
-Restart your terminal after installation so the PATH change takes effect.
+- Define <name> = <value>   define a variable
+- Display <text>            write text to stdout
+- Print <number>            write a number to stdout
+- Show <number>             write a number to stdout
+- Output <text>             write text to stdout
+- If <condition> then ... End If   conditional block
+- Otherwise                 else branch for an If block
 
-## Usage
+Conditions use is, is not, is greater than, is less than, and be.
 
-```text
-eng [your_script.eng | update]
-```
+The interpreter also understands the update argument, which prints update
+instructions, and an interactive REPL (type exit or quit to leave).
 
-- `eng` — interactive mode
-- `eng script.eng` — run the given script file
-- `eng update` — update EngLang via the installer
+Installation
+------------
 
-## Files
+On Windows, run install.ps1 in PowerShell. The script:
 
-- `eng.exe` — pre-compiled binary (MinGW-w64 console executable, x86-64)
-- `install.ps1` — PowerShell installer for Windows
-- `LICENSE` — Unlicense (public domain)
+1. creates ~/ENG
+2. downloads eng.exe into that directory
+3. adds ~/ENG to the user PATH
+4. reminds you to restart the terminal
 
-## License
+One-liner:
 
-This is free and unencumbered software released into the public domain. See `LICENSE` for details.
+    Invoke-WebRequest -Uri "https://raw.githubusercontent.com/pripro101/ENG/main/install.ps1" -OutFile "$env:TEMP\install_eng.ps1"; & "$env:TEMP\install_eng.ps1"; Remove-Item "$env:TEMP\install_eng.ps1"
+
+After installation, restart your terminal and run eng from any directory.
+
+Note: in this repository the compiled binary is committed at the repository
+root as eng.exe, while install.ps1 downloads it from bin/eng.exe on the
+default branch. Keep both locations in sync when publishing a new build.
+
+Usage
+-----
+
+Run a script file:
+
+    eng myscript.eng
+
+Start the interactive session:
+
+    eng
+    eng> Output "Hello, EngLang"
+    Hello, EngLang
+    eng> exit
+
+Print update instructions:
+
+    eng update
+
+See docs/USAGE.md for more details and docs/LANGUAGE.md for the language
+reference. Example scripts live in examples/.
+
+Examples
+--------
+
+examples/hello.eng:
+
+    Output "Hello, EngLang"
+
+examples/check.eng:
+
+    Define score = 85
+    If score is less than 50 then
+        Output "too low"
+    Otherwise
+        Output "ok"
+    End If
+
+Updating
+--------
+
+Re-run install.ps1, or print the update notice with:
+
+    eng update
+
+License
+-------
+
+This is free and unencumbered software released into the public domain. See
+LICENSE (based on the Unlicense, https://unlicense.org).

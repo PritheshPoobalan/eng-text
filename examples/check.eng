@@ -1,0 +1,6 @@
+Define score = 85
+If score is less than 50 then
+    Output "too low"
+Otherwise
+    Output "ok"
+End If
