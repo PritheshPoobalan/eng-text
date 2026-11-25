@@ -40,3 +40,4 @@
 - 2026-11-25T09:42:14Z | Document known limitations
 - 2026-11-25T09:42:14Z | Add example commands block
 - 2026-11-25T09:42:14Z | Create contributing code of conduct pointer
+- 2026-11-25T09:42:14Z | Document release process
