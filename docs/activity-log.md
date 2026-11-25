@@ -37,3 +37,4 @@
 - 2026-11-25T09:42:14Z | Document deployment steps
 - 2026-11-25T09:42:14Z | Add code comments for imports and modules
 - 2026-11-25T09:42:14Z | Improve README readability
+- 2026-11-25T09:42:14Z | Document known limitations
