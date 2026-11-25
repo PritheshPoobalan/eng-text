@@ -30,3 +30,4 @@
 - 2026-11-25T09:42:13Z | Create example test file
 - 2026-11-25T09:42:13Z | Document security considerations
 - 2026-11-25T09:42:13Z | Add comments for public API functions
+- 2026-11-25T09:42:13Z | Update README with support contact info
