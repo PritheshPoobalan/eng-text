@@ -1,0 +1,6 @@
+Define score = 85
+If score is greater than 50 Then
+Display pass
+Otherwise
+Display fail
+End If
