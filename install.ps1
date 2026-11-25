@@ -7,7 +7,7 @@ Write-Host "--- EngLang Installer for Windows (Pre-compiled) ---" -ForegroundCol
 $InstallDirName = "ENG"
 $InstallPath = Join-Path -Path $env:USERPROFILE -ChildPath $InstallDirName
 $ExecutableName = "eng.exe"
-$DownloadUrl = "https://raw.githubusercontent.com/pripro101/ENG/main/bin/eng.exe" # Actual URL for the pre-compiled eng.exe
+$DownloadUrl = "https://raw.githubusercontent.com/PritheshPoobalan/ENG/main/eng.exe" # Raw URL for the pre-compiled eng.exe in this repo
 
 # --- Script Body ---
 Write-Host "Starting EngLang installation..."
