@@ -2,3 +2,4 @@
 - 2026-11-25T09:42:13Z | Add installation instructions to README
 - 2026-11-25T09:42:13Z | Add usage examples to README
 - 2026-11-25T09:42:13Z | Document contributing guidelines in README
+- 2026-11-25T09:42:13Z | Clarify license information in README
