@@ -107,3 +107,8 @@ License
 
 This is free and unencumbered software released into the public domain. See
 LICENSE (based on the Unlicense, https://unlicense.org).
+
+## Documentation update 1
+
+Improved project documentation for ENG (entry 1, 2026-11-25T08:03:54Z).
+- Clarified repository structure and purpose.
