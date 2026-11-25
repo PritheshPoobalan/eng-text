@@ -28,3 +28,4 @@
 - 2026-11-25T09:42:13Z | Improve README installation troubleshooting
 - 2026-11-25T09:42:13Z | Add documentation for edge cases
 - 2026-11-25T09:42:13Z | Create example test file
+- 2026-11-25T09:42:13Z | Document security considerations
