@@ -11,3 +11,4 @@
 - 2026-11-25T09:42:13Z | Create API endpoint documentation
 - 2026-11-25T09:42:13Z | Document environment variables
 - 2026-11-25T09:42:13Z | Add troubleshooting section to docs
+- 2026-11-25T09:42:13Z | Update changelog with recent changes
