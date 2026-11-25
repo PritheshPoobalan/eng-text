@@ -53,3 +53,4 @@
 - 2026-11-25T09:42:14Z | Improve code comment clarity
 - 2026-11-25T09:42:14Z | Document module responsibilities
 - 2026-11-25T09:42:14Z | Create example feature file
+- 2026-11-25T09:42:14Z | Add comments for external dependencies
