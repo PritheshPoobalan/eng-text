@@ -1,2 +1,3 @@
 - 2026-11-25T09:42:12Z | Update README project overview section
 - 2026-11-25T09:42:13Z | Add installation instructions to README
+- 2026-11-25T09:42:13Z | Add usage examples to README
